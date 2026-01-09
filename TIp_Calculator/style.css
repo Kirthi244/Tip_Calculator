@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eef2f7, #f9fbfd);
+}
+
+.container {
+  max-width: 380px;
+  margin: auto;
+  min-height: 100vh;
+  background: white;
+  padding: 24px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 500;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.error {
+  color: #d93025;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.result {
+  display: none;
+  margin-top: 24px;
+}
+
+.highlight {
+  background: #2563eb;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.highlight .label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.highlight .amount {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.breakdown {
+  margin-top: 14px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.breakdown p {
+  margin: 6px 0;
+}
+
+.message {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #374151;
+}
